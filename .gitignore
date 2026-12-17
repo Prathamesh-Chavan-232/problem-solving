@@ -3,3 +3,5 @@
 /input.txt
 /output.txt
 /error.txt
+node_modules
+dist
