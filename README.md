@@ -31,6 +31,17 @@ A repository of all my contests & practice problems
 - Math (Reservoir Sampling, Rejection Sampling...etc)
 - and more...
 
+#### Running JS / TS
+
+TypeScript tooling lives at the repo root, so any `.ts`/`.js` file anywhere can be run (`pnpm install` once):
+
+```sh
+pnpm run:file path/to/file.ts < input.txt   # run any file (tsx)
+pnpm run:watch path/to/file.ts              # re-run on save
+pnpm aoc                                    # Advent of Code: pick a day, run both parts
+pnpm test | pnpm typecheck | pnpm lint
+```
+
 #### Questions from
 
 - [Leetcode](https://leetcode.com)
